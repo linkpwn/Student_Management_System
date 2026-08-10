@@ -1,0 +1,23 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
+obj/
+
+# Runtime/user data (may contain account or student information)
+passwords.txt
+students.dat
+hp.txt
+ma.txt
+
+# Encryption/decryption runtime outputs
+加密前
+加密后
+解密后
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
